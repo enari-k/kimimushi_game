@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39152d1dd8222474a83e1a381d10d1dd, type: 3}
+  m_Name: Enemy_Cultist_Leader
+  m_EditorClassIdentifier: 
+  enemyName: "\u6559\u5F92\u30A8\u30EA\u30FC\u30C8"
+  maxHp: 50
+  breakGaugeMax: 18
+  battlePrefab: {fileID: 8388548855594052754, guid: 59101f3c6adc24f429d28ae0c420cb33, type: 3}
+  actions:
+  - type: 0
+    message: "\u6559\u5F92\u30A8\u30EA\u30FC\u30C8\u306E\u901A\u5E38\u653B\u6483\uFF01\uFF01"
+    damage: 7
+    animationLeadIn: 0.3776667
+    evadeWindow: 0.45
+    animationTrigger: Attack
+  gimmick: 0

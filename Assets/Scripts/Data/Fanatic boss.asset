@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39152d1dd8222474a83e1a381d10d1dd, type: 3}
+  m_Name: Fanatic boss
+  m_EditorClassIdentifier: 
+  enemyName: "\u72C2\u4FE1\u8005"
+  maxHp: 150
+  breakGaugeMax: 25
+  battlePrefab: {fileID: 7855727938192386429, guid: 772decacd7653d44e844f002bd0b957c, type: 3}
+  actions:
+  - type: 1
+    message: "\u72C2\u4FE1\u8005\u306F\u529B\u3092\u305F\u3081\u3066\u3044\u308B"
+    damage: 8
+    animationLeadIn: 0.925
+    evadeWindow: 0.3
+    animationTrigger: Action
+  - type: 0
+    message: "\u72C2\u4FE1\u8005\u306E\u672C\u6C17\u306E\u4E00\u6483"
+    damage: 18
+    animationLeadIn: 0.536
+    evadeWindow: 0.3
+    animationTrigger: Attack
+  gimmick: 2

@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39152d1dd8222474a83e1a381d10d1dd, type: 3}
+  m_Name: Armored Priest boss
+  m_EditorClassIdentifier: 
+  enemyName: "\u88C5\u7532\u795E\u5B98\u5175"
+  maxHp: 120
+  breakGaugeMax: 22
+  battlePrefab: {fileID: 8399078793101547400, guid: fc1b137926b0eed4da9587ee31e6901c, type: 3}
+  actions:
+  - type: 0
+    message: "\u88C5\u7532\u795E\u5B98\u5175\u306E\u653B\u6483"
+    damage: 10
+    animationLeadIn: 0.2693333
+    evadeWindow: 0.35
+    animationTrigger: Attack
+  - type: 0
+    message: "\u88C5\u7532\u795E\u5B98\u5175\u306E\u653B\u6483"
+    damage: 10
+    animationLeadIn: 0.2693333
+    evadeWindow: 0.35
+    animationTrigger: Attack
+  - type: 0
+    message: "\u88C5\u7532\u795E\u5B98\u5175\u306E\u653B\u6483"
+    damage: 10
+    animationLeadIn: 0.2693333
+    evadeWindow: 0.35
+    animationTrigger: Attack
+  - type: 0
+    message: "\u88C5\u7532\u795E\u5B98\u5175\u306E\u653B\u6483"
+    damage: 10
+    animationLeadIn: 0.2693333
+    evadeWindow: 0.35
+    animationTrigger: Attack
+  - type: 1
+    message: "\u88C5\u7532\u795E\u5B98\u5175\u306F\u6B21\u306E\u5F37\u653B\u6483\u306E\u6E96\u5099\u3092\u3057\u3066\u3044\u308B"
+    damage: 0
+    animationLeadIn: 1
+    evadeWindow: 0.35
+    animationTrigger: Action
+  - type: 0
+    message: "\u88C5\u7532\u795E\u5B98\u5175\u306E\u5F37\u653B\u6483"
+    damage: 18
+    animationLeadIn: 0.4665
+    evadeWindow: 0.35
+    animationTrigger: Attack1
+  gimmick: 5
